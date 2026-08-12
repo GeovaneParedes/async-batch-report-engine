@@ -45,8 +45,12 @@ jobs:
 
     - name: Run Tests
       env:
+        PYTHONPATH: .
         DB_HOST: localhost
         DB_PORT: 5432
+        DB_NAME: reports_db
+        DB_USER: postgres
+        DB_PASSWORD: postgrespassword
         REDIS_URL: redis://localhost:6379/0
       run: |
         pytest

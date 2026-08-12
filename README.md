@@ -1,5 +1,12 @@
 # ⚙️ Async Batch Report Engine (Bovespa / Nasdaq Financial Processing)
 
+[![Python Django CI](https://github.com/GeovaneParedes/async-batch-report-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/GeovaneParedes/async-batch-report-engine/actions/workflows/ci.yml)
+![Python Version](https://img.shields.io/badge/python-3.12-blue.svg)
+![Django Version](https://img.shields.io/badge/django-5.0-green.svg)
+![Celery](https://img.shields.io/badge/celery-5.3-green.svg)
+![Redis](https://img.shields.io/badge/redis-7.0-red.svg)
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Motor de processamento assíncrono em lote de alta performance em **Python 3.12 / Django**, capaz de ingerir, validar e analisar grandes volumes de dados financeiros (Bovespa / Nasdaq) de milhões de linhas de forma streaming (*chunk-by-chunk*), com **Celery**, **Redis** e notificações em tempo real via **WebSockets (Django Channels)**.
 
 ---
